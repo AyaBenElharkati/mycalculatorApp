@@ -1,6 +1,6 @@
 # mycalculatorApp
 
-# Android Calculator App
+
 
 ## Application Screenshots
 
